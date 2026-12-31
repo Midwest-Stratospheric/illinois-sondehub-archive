@@ -1,16 +1,16 @@
 # Illinois SondeHub Archive
 
-**Maintained by [Aerostratospheric](https://www.midwestsds.com)**  
+**Maintained by [Aerostratospheric](https://www.aerostratospheric.com)**  
 Casey, Illinois · NASA GLOBE GO-4VW9B · Open atmospheric data
 
 Daily archive of public SondeHub telemetry focused on the **Illinois / Casey IL region**.  
-This repository supports the [MSDS Atmospheric Explorer](https://www.midwestsds.com/atmospheric-explorer.html) and open research into vertical atmospheric profiles, wind, and near-space conditions over the Midwest.
+This repository supports the [MSDS Atmospheric Explorer](https://www.aerostratospheric.com/atmospheric-explorer.html) and open research into vertical atmospheric profiles, wind, and near-space conditions over the Midwest.
 
 ## Operation Canis Major
 
-<img src="https://www.midwestsds.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
+<img src="https://www.aerostratospheric.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
 
-This project is part of [Operation Canis Major](https://www.midwestsds.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.midwestsds.com/operation-canis-major.html
+This project is part of [Operation Canis Major](https://www.aerostratospheric.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.aerostratospheric.com/operation-canis-major.html
 
 ## Coverage Area
 
@@ -72,7 +72,7 @@ A GitHub Action runs daily (≈ 12:00 UTC) to:
   https://sondehub.org · https://github.com/projecthorus/sondehub-infra  
   Data licensed **Creative Commons BY-SA 2.0**
 - **Aerostratospheric** — curation, regional filtering, Atmospheric Explorer integration  
-  https://www.midwestsds.com · Casey, Illinois
+  https://www.aerostratospheric.com · Casey, Illinois
 - Amateur radio community receivers that upload to SondeHub
 
 When using this archive please attribute both **SondeHub** and **Aerostratospheric**.
